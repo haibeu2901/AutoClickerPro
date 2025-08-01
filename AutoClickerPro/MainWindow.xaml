@@ -5,7 +5,7 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:AutoClickerPro"
         mc:Ignorable="d"
-        Title="Auto Clicker Pro" Height="820" Width="700"
+        Title="Auto Clicker Pro" Height="850" Width="700"
         Background="#F5F6FA" ResizeMode="CanMinimize"
         WindowStartupLocation="CenterScreen">
     <Window.Resources>
